@@ -149,7 +149,7 @@ Keeping your coursework on GitHub gives you a full history of your changes and a
 ### Step 1: Create a repository
 
 1. On GitHub, click the **+** in the top right, then **New repository**.
-2. Give it a name (for example, `ml-chem-coursework`).
+2. Give it a name (for example, `ml-chem-coursework_{last_name}`).
 3. Choose **Private** if the repository will hold graded work.
 4. Tick **Add a README file**, then click **Create repository**.
 5. Add me (bouye91) as a viewer to your repo.
